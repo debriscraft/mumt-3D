@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+samples/_seq*/
+samples/_smoke*
+renders/_logs*/
+logs/
+.venv/

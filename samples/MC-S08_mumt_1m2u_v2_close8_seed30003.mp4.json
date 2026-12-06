@@ -1,0 +1,27 @@
+{
+  "seed": 30003,
+  "outcome": "win",
+  "steps": 579,
+  "frames": 659,
+  "fps": 24,
+  "duration_s": 27.458333333333332,
+  "h": 10,
+  "policy_kind": "entity",
+  "roles": {
+    "A01": "manned",
+    "D01": "uav",
+    "D02": "uav",
+    "B01": "enemy",
+    "B02": "enemy"
+  },
+  "ckpt": "weights/entity_bc.pt",
+  "config": "scenes/MC-S08_mumt_1m2u_v2_close8.json",
+  "option_usage": {
+    "EVADE": 1.072538860103627,
+    "GUIDE": 0.7219343696027634,
+    "ATTACK": 0.31088082901554404,
+    "DEFAULT": 0.31088082901554404
+  },
+  "fatigue_gate": null,
+  "phi_end": null
+}
