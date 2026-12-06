@@ -6,3 +6,6 @@ samples/_smoke*
 renders/_logs*/
 logs/
 .venv/
+datasets/**/*.zip
+datasets/*.zip
+datasets/**/Raw_Data.zip

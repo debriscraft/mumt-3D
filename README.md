@@ -31,6 +31,7 @@
 ├── scenes/                   # 场景配置（MC-S01 … MC-S10）
 ├── weights/                  # 策略权重（entity_bc.pt、gate_3v2.pt）
 ├── samples/                  # 示例视频
+├── datasets/                 # 数据集元数据、KSS/RSME 明文与许可文本（原始压缩包不入库）
 ├── docs/                     # 场景清单与说明
 └── bvr_sim/                  # 仿真引擎（JSBSim 6-DoF + BVR 环境，GPL-3.0）
 ```
@@ -66,7 +67,12 @@ $env:PYTHONPATH="bvr_sim"; python render_duel_policy.py --config scenes/MC-S08_m
 - 3D 相机按最远两机取景，BVR 远距态势下机体偏小、双方垂直高差大时可能只有部分飞机在框内，属取景策略的固有表现。
 - 仿真为纯软件环境，未含实物试飞数据；策略权重来自仿真内训练。
 
+## 数据集
+
+`datasets/` 收录本工程人因建模所用公共数据集的元数据、可直接读取的明文小文件与许可文本：COG-BCI 完整库的 `KSS.txt`/`RSME.txt`（人因标定只依赖这两个文件）、Zenodo 来源元数据、SEED-VIG 许可与申请说明，以及覆盖 70 个文件的 `MANIFEST_SHA256.txt`。原始压缩包（34.98 GiB）与 SEED-VIG 数据不入库：前者超出 GitHub 单文件 100 MB 上限，后者许可禁止再分发。获取入口与使用注意事项见 [datasets/README.md](datasets/README.md)。
+
 ## 许可
+
 
 本仓库整体按 **GPL-3.0** 发布（`LICENSE`）：可视化与策略代码（`render_*.py`、`*_policy.py`、场景配置、权重、示例视频）由 **Mavyn Chown** 于 2026 年开发；仿真引擎 `bvr_sim`（含 JSBSim 飞行力学模型）为上流开源组件，遵循其 GPL-3.0 许可，版权归原作者所有，详见 `bvr_sim/LICENSE` 与 `bvr_sim/CITATION.cff`。
 
